@@ -5,7 +5,7 @@
   "features": {
     "ghcr.io/devcontainers/features/desktop-lite:1": {}
   },
-  "updateContentCommand": "pip install pygame-ce",
+  "updateContentCommand": "pip install pygame-ce pytmx",
   "customizations": {
     "vscode": {
       "extensions": ["ms-python.python"]
