@@ -1,6 +1,6 @@
 {  
   "name": "Python Development with VNC Desktop",
-  "image": "mcr.microsoft.com/devcontainers/python:3.9-bullseye",
+  "image": "mcr.microsoft.com/devcontainers/python:3",
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y python3-tk xvfb x11vnc tiled",
   "features": {
     "ghcr.io/devcontainers/features/desktop-lite:1": {}
